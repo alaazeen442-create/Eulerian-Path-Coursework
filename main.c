@@ -1,0 +1,3 @@
+﻿Build started at 19:22...
+========== Build: 0 succeeded, 0 failed, 1 up-to-date, 0 skipped ==========
+========== Build completed at 19:22 and took 00,069 seconds ==========
